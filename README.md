@@ -14,4 +14,12 @@ The folder numbers follow the manuscript topics. Each script's `library()` calls
 
 The niche-modelling script reads `Azorella.point.filtered.csv`. The 11 mainland taxa used in the models represent 1,120 records from that table. The separate range-filtered notebook export belongs to a different occurrence workflow.
 
-This draft contains analysis code only. Reproducing the results requires the corresponding inputs and software versions. The scripts have not been run from a clean checkout.
+The numbered folders also contain selected analysis inputs and outputs:
+
+- **01** PacBio read-length summaries, HybPiper statistics, locus-length and paralog tables, rooted ASTRAL trees, and PhyParts summaries.
+- **02** Genome-size and ploidy tables and the rooted tree used in the analysis.
+- **03** Stomatal size and density measurements and the guard-cell summary.
+- **04** Filtered occurrence coordinates and model summaries for AUC, niche breadth, overlap, identity, background tests and variable importance. The occurrence table contains 1,481 records overall. The AUC table identifies the 11 modelled taxa and reports 779 training and 341 test records.
+- **05** Trait and climate inputs, the rooted tree used for PGLS, and the OLS and PGLS results table.
+
+Some inputs, including raw occurrence downloads and environmental rasters, are still required to reproduce the full workflow. The scripts have not been run from a clean checkout.

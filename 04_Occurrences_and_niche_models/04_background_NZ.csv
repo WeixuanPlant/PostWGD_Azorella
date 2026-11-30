@@ -1,0 +1,56 @@
+"","Species1","Species2","P.value.D","P.value.I"
+"D","A. allanii","A. colensoi",0.0594059405940594,0.0594059405940594
+"D1","A. allanii","A. pallida",0.108910891089109,0.148514851485149
+"D2","A. allanii","A. roughii",0.178217821782178,0.207920792079208
+"D3","A. allanii","A. cockaynei",0.475247524752475,0.485148514851485
+"D4","A. allanii","A. exigua",0.133663366336634,0.133663366336634
+"D5","A. allanii","A. haastii subsp. cyanopetala",0.138613861386139,0.138613861386139
+"D6","A. allanii","A. haastii subsp. haastii",0.128712871287129,0.128712871287129
+"D7","A. allanii","A. hydrocotyloides",0.495049504950495,0.475247524752475
+"D8","A. allanii","A. hookeri",0.267326732673267,0.277227722772277
+"D9","A. allanii","A. nitens",0.0693069306930693,0.0693069306930693
+"D10","A. colensoi","A. pallida",0.227722772277228,0.198019801980198
+"D11","A. colensoi","A. roughii",0.148514851485149,0.138613861386139
+"D12","A. colensoi","A. cockaynei",0.396039603960396,0.336633663366337
+"D13","A. colensoi","A. exigua",0.133663366336634,0.133663366336634
+"D14","A. colensoi","A. haastii subsp. cyanopetala",0.198019801980198,0.168316831683168
+"D15","A. colensoi","A. haastii subsp. haastii",0.247524752475248,0.207920792079208
+"D16","A. colensoi","A. hydrocotyloides",0.425742574257426,0.465346534653465
+"D17","A. colensoi","A. hookeri",0.0693069306930693,0.0594059405940594
+"D18","A. colensoi","A. nitens",0.118811881188119,0.0891089108910891
+"D19","A. pallida","A. roughii",0.0198019801980198,0.0198019801980198
+"D20","A. pallida","A. cockaynei",0.396039603960396,0.405940594059406
+"D21","A. pallida","A. exigua",0.118811881188119,0.108910891089109
+"D22","A. pallida","A. haastii subsp. cyanopetala",0.0891089108910891,0.0792079207920792
+"D23","A. pallida","A. haastii subsp. haastii",0.099009900990099,0.0891089108910891
+"D24","A. pallida","A. hydrocotyloides",0.0099009900990099,0.0198019801980198
+"D25","A. pallida","A. hookeri",0.267326732673267,0.297029702970297
+"D26","A. pallida","A. nitens",0.366336633663366,0.356435643564356
+"D27","A. roughii","A. cockaynei",0.420792079207921,0.450495049504951
+"D28","A. roughii","A. exigua",0.346534653465347,0.297029702970297
+"D29","A. roughii","A. haastii subsp. cyanopetala",0.168316831683168,0.158415841584158
+"D30","A. roughii","A. haastii subsp. haastii",0.168316831683168,0.158415841584158
+"D31","A. roughii","A. hydrocotyloides",0.0792079207920792,0.108910891089109
+"D32","A. roughii","A. hookeri",0.0891089108910891,0.099009900990099
+"D33","A. roughii","A. nitens",0.267326732673267,0.247524752475248
+"D34","A. cockaynei","A. exigua",0.0297029702970297,0.0297029702970297
+"D35","A. cockaynei","A. haastii subsp. cyanopetala",0.306930693069307,0.475247524752475
+"D36","A. cockaynei","A. haastii subsp. haastii",0.504950495049505,0.445544554455446
+"D37","A. cockaynei","A. hydrocotyloides",0.138613861386139,0.0891089108910891
+"D38","A. cockaynei","A. hookeri",0.168316831683168,0.178217821782178
+"D39","A. cockaynei","A. nitens",0.386138613861386,0.306930693069307
+"D40","A. exigua","A. haastii subsp. cyanopetala",0.277227722772277,0.227722772277228
+"D41","A. exigua","A. haastii subsp. haastii",0.118811881188119,0.118811881188119
+"D42","A. exigua","A. hydrocotyloides",0.108910891089109,0.099009900990099
+"D43","A. exigua","A. hookeri",0.287128712871287,0.287128712871287
+"D44","A. exigua","A. nitens",0.386138613861386,0.376237623762376
+"D45","A. haastii subsp. cyanopetala","A. haastii subsp. haastii",0.0198019801980198,0.0099009900990099
+"D46","A. haastii subsp. cyanopetala","A. hydrocotyloides",0.099009900990099,0.0693069306930693
+"D47","A. haastii subsp. cyanopetala","A. hookeri",0.297029702970297,0.297029702970297
+"D48","A. haastii subsp. cyanopetala","A. nitens",0.287128712871287,0.277227722772277
+"D49","A. haastii subsp. haastii","A. hydrocotyloides",0.0693069306930693,0.0594059405940594
+"D50","A. haastii subsp. haastii","A. hookeri",0.386138613861386,0.425742574257426
+"D51","A. haastii subsp. haastii","A. nitens",0.257425742574257,0.267326732673267
+"D52","A. hydrocotyloides","A. hookeri",0.356435643564356,0.356435643564356
+"D53","A. hydrocotyloides","A. nitens",0.366336633663366,0.326732673267327
+"D54","A. hookeri","A. nitens",0.188118811881188,0.188118811881188

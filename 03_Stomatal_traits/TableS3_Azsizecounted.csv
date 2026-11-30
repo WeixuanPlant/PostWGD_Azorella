@@ -1,0 +1,60 @@
+,Table_Name,accession,Freq,X1,Guardcelllength,SD,SpeciesName
+1,Azallanii,HMM659,3,Azallanii,20.417004048583,2.74944826911444,Azorella allanii
+2,Azallanii,HMM658,3,Azallanii,20.3050583657588,2.32584277746506,Azorella allanii
+3,Azallanii,HMM646,3,Azallanii,17.5983263598326,1.68597692616558,Azorella allanii
+4,Azallanii,HMM591,3,Azallanii,19.6290196078431,1.67642905885629,Azorella allanii
+5,Azallanii,WX2,3,Azallanii,20.6094262295082,2.20013871585887,Azorella allanii
+6,Azburkartii,cc71,1,Azburkartii,18.5794871794872,1.68416455740235,Azorella burkartii
+7,Azburkartii,GMP243,1,Azburkartii,18.7571428571429,1.61790934913576,Azorella burkartii
+8,Azcockaynei,BillLee,1,Azcockaynei,17.9728971962617,2.26009559379803,Azorella cockaynei
+9,Azcockaynei,HMM720,1,Azcockaynei,17.1897959183673,1.63030943755319,Azorella cockaynei
+10,Azcolensoi,AK1679,1,Azcolensoi,19.3472727272727,1.30353572532761,Azorella colensoi
+11,Azcolensoi,HMM648,3,Azcolensoi,18.8790262172285,1.60741064230466,Azorella colensoi
+12,Azcolensoi,HMM654,3,Azcolensoi,20.055601659751,1.98544174110714,Azorella colensoi
+13,Azcolensoi,AK28948,1,Azcolensoi,20.5,1.42316008073042,Azorella colensoi
+14,Azcolensoi,HMM655,3,Azcolensoi,19.9377245508982,1.55219951530445,Azorella colensoi
+15,Azcynopetala,HMM625,3,Azcynopetala,16.6318897637795,1.9109955323231,Azorella haastii subsp. cyanopetala
+16,Azcynopetala,HMM620,3,Azcynopetala,15.671375464684,1.42897728677267,Azorella haastii subsp. cyanopetala
+17,Azcynopetala,WX4,3,Azcynopetala,13.7665071770335,2.04091037171673,Azorella haastii subsp. cyanopetala
+18,Azexigua,HMM671,1,Azexigua,13.5081395348837,1.27917391691385,Azorella exigua
+19,Azexigua,CaraLis,1,Azexigua,16.6392857142857,2.00024129818511,Azorella exigua
+20,Azfragosea,CANB79785,1,Azfragosea,15.2409638554217,1.4994337260038,Azorella fragosea
+21,Azfragosea,CANB79845,1,Azfragosea,14.0832,1.59892786659707,Azorella fragosea
+22,Azhaastii,HMM629,3,Azhaastii,22.1011111111111,4.06943902203557,Azorella haastii subsp. haastii
+23,Azhaastii,HMM581,3,Azhaastii,16.3016574585635,1.43776350775631,Azorella haastii subsp. haastii
+24,Azhaastii,HMM622,3,Azhaastii,15.2602209944751,1.58635429551223,Azorella haastii subsp. haastii
+25,Azhaastii,HMM595,3,Azhaastii,19.2971830985915,3.51848096781083,Azorella haastii subsp. haastii
+26,Azhaastii,HMM611,3,Azhaastii,15.7595628415301,1.54486167990543,Azorella haastii subsp. haastii
+27,Azhaastii,HMM689,3,Azhaastii,18.8850746268657,3.71089652266238,Azorella haastii subsp. haastii
+28,Azhaastii,HMM727,2,Azhaastii,18.0472972972973,1.78897247787634,Azorella haastii subsp. haastii
+29,Azhaastii,BR,1,Azhaastii,22.7880597014925,2.29178522369206,Azorella haastii subsp. haastii
+30,Azhaastii,HMM574,3,Azhaastii,15.2572222222222,1.25248492918176,Azorella haastii subsp. haastii
+31,Azhaastii,HMM550,3,Azhaastii,15.3347826086957,1.79799127641888,Azorella haastii subsp. haastii
+32,Azhaastii,HMM685,3,Azhaastii,18.4445595854922,2.55575004031429,Azorella haastii subsp. haastii
+33,Azhaastii,HMM718,2,Azhaastii,19.989932885906,2.59221143632235,Azorella haastii subsp. haastii
+34,Azhookeri,AK35132,1,Azhookeri,19.7979591836735,2.03884054018438,Azorella hookeri
+35,Azhookeri,AK20901,1,Azhookeri,19.9716666666667,1.61582131780511,Azorella hookeri
+36,Azhookeri,AK28819,1,Azhookeri,16.822641509434,1.10342848735447,Azorella hookeri
+37,Azhookeri,PeterRoun,1,Azhookeri,17.1553571428571,1.84084166944038,Azorella hookeri
+38,Azhookeri,PeterFinger,4,Azhookeri,17.8796460176991,2.16627316599158,Azorella hookeri
+39,Azhydrocotyloides,HMM675,3,Azhydrocotyloides,23.4036697247706,2.73829058337259,Azorella hydrocotyloides
+40,Azhydrocotyloides,HMM571,1,Azhydrocotyloides,23.6486956521739,2.7260074660216,Azorella hydrocotyloides
+41,Azhydrocotyloides,HMM529,3,Azhydrocotyloides,19.9031088082902,2.3530323241102,Azorella hydrocotyloides
+42,Azlyalii,CHR54235,1,Azlyalii,17.7111111111111,1.29054585629444,Azorella lyallii
+43,Azlycopodioides,GMplunkett243,1,Azlycopodioides,13.9228571428571,1.48365322456304,Azorella lycopodioides
+44,Aznitens,HMM732,3,Aznitens,17.7945945945946,2.00211823744571,Azorella nitens
+45,Aznitens,HMM724,2,Aznitens,18.694578313253,1.65270232426101,Azorella nitens
+46,Aznitens,HMM723,2,Aznitens,18.8628787878788,2.29215073851966,Azorella nitens
+47,Aznitens,WX3,2,Aznitens,17.51,1.5219250355893,Azorella nitens
+48,Aznitens,Sofi,1,Aznitens,16.2257352941176,1.68944419190452,Azorella nitens
+49,Azpallida,BrokenRiver,3,Azpallida,16.6251366120219,2.02140247742504,Azorella pallida
+50,Azpallida,GM253,1,Azpallida,16.462962962963,1.87136276610815,Azorella pallida
+51,Azpallida,Craigieburn,2,Azpallida,19.4261146496815,1.68268506799497,Azorella pallida
+52,Azpolaris,CIAP,3,Azpolaris,14.8006211180124,1.88044199905268,Azorella polaris
+53,Azpolaris,EIAP,3,Azpolaris,16.1352631578947,1.71126633522198,Azorella polaris
+54,Azranunculus,GMP2447,2,Azranunculus,17.7724770642202,3.33391304846825,Azorella ranunculus
+55,Azranunculus,GMP244,1,Azranunculus,17.0098360655738,1.77704857540368,Azorella ranunculus
+56,Azroughii,WX1,3,Azroughii,23.1093896713615,3.01115944936755,Azorella roughii
+57,Azroughii,WX7,3,Azroughii,23.1118918918919,3.74637058991029,Azorella roughii
+58,Azroughii,WX8,3,Azroughii,23.6162895927602,2.61607040274502,Azorella roughii
+59,Azschizeilema,CHR57215,1,Azschizeilema,13.8254901960784,1.37169138471522,Azorella schizeilema

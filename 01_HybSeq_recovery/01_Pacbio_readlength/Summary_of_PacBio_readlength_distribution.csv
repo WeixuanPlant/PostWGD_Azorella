@@ -1,0 +1,21 @@
+TreeName,ID,FileName,length0_500,length500_1000,length1000_1500,length1500_2000,length2000plus,TotalHiFireads
+Azhookeri_Cas_pacbio,S001_Azho,S001_Azho_bc23.fastq ,42720,146869,124219,42420,4573,360801
+Azcyanopetala_Bro5_pacbio,S002_Azcya,S002_Azcya_bc24.fastq ,41175,156499,93831,8361,506,300372
+Azcockaynei_Man5_pacbio,S003_Azcoc,S003_Azcoc_bc25.fastq ,31453,61435,16038,382,10,109318
+Azcyanopetala_Tak10_pacbio,S004_Azcya,S004_Azcya_bc26.fastq ,51947,139610,27400,2345,168,221470
+Azhaastii_Pat5_pacbio,S005_Azha,S005_Azha_bc27.fastq ,50223,128125,33086,1387,105,212926
+Azhookeri_Mon_pacbio,S006_Azho,S006_Azho_bc28.fastq ,58006,103224,6498,50,3,167781
+Azhydrocotyloides_Dob6_pacbio,S007_Azhy,S007_Azhy_bc29.fastq ,59400,118138,28761,1249,31,207579
+Azpallida_Bro5_pacbio,S008_Azpa,S008_Azpa_bc30.fastq ,56744,114705,16473,289,6,188217
+Azexigua_Wet4_pacbio,S009_Azex,S009_Azex_bc31.fastq ,37832,84612,15049,498,21,138012
+Aznitens_Boy_pacbio,S010_Aznit,S010_Aznit_bc32.fastq ,19898,57716,41279,6836,337,126066
+Azroughii_Sta5_pacbio,S011_Azro,S011_Azro_bc33.fastq ,16808,40848,6464,604,34,64758
+Azhaastii_Bri1_pacbio,S012_Azha,S012_Azha_bc34.fastq ,23189,89637,86600,20403,1102,220931
+Azburkartii_NYBG714_pacbio,S013_Azbur,S013_Azbur_bc35.fastq ,19088,34520,13025,872,24,67529
+Azfragosea_CANB798456_pacbio,S014_Azfra,S014_Azfra_bc36.fastq ,27416,28919,7339,340,11,64025
+Azallanii_HikB7_pacbio,S015_Azal,S015_Azal_bc37.fastq ,48785,36477,3816,119,16,89213
+Azcolensoi_BellA2_pacbio,S016_S020_Azcol,S016_S020_Azcol.fastq,76071,46330,5125,341,14,127881
+Aznitens_Wai3_pacbio,S017_Aznit,S017_Aznit_bc39.fastq ,34364,78003,25796,1345,25,139533
+Azranunculus_NYBG2447_pacbio,S018_Azran,S018_Azran_bc40.fastq ,3787,5566,1492,82,3,10930
+Azpolaris_Camp2_pacbio,S021_Azha,S021_Azha_bc43.fastq ,30826,78677,33569,6264,586,149922
+Azhaastii_Tow10_pacbio,S022_Azpol,S022_Azpol_bc44.fastq ,43290,114945,46276,6518,549,211578

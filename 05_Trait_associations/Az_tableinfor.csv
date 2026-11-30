@@ -1,0 +1,22 @@
+NO,TreeName,Table_Name,SpeciesName,ChromosomeNumber,PloidyLevel,GenomeSize,Group
+1,Azallanii_HikB7,Azallanii,Azorella allanii,32,4,6.68,NZ1
+2,Azburkartii_NYBG714,Azburkartii,Azorella burkartii,NA,NA,8.53,SA
+3,Azcockaynei_Man5,Azcockaynei,Azorella cockaynei,48,6,8.59,NZ1
+4,Azcolensoi_BellA2,Azcolensoi,Azorella colensoi,32,10,14.6,NZ1
+5,Azcyanopetala_Bro5,Azcynopetala,Azorella haastii subsp. cyanopetala,32,4,4.53,NZ2
+6,Azcyanopetala_Tak10,Azcynopetala,Azorella haastii subsp. cyanopetala,32,4,4.53,NZ2
+7,Azexigua_Wet4,Azexigua,Azorella exigua,32,4,6.76,NZ2
+8,Azfragosea_CANB798456,Azfragosea,Azorella fragosea,NA,NA,NA,Au
+9,Azhaastii_Bri1,Azhaastii,Azorella haastii subsp. haastii,32,4,5.55,NZ2
+10,Azhaastii_Pat5,Azhaastii,Azorella haastii subsp. haastii,32,4,5.55,NZ2
+11,Azhaastii_Tow10,Azhaastii,Azorella haastii subsp. haastii,32,4,5.55,NZ2
+12,Azhookeri_Cas,Azhookeri,Azorella hookeri,48,6,8.77,NZ1
+13,Azhookeri_Mon,Azhookeri,Azorella hookeri,48,6,8.77,NZ1
+14,Azhydrocotyloides_Dob6,Azhydrocotyloides,Azorella hydrocotyloides,32,4,4.32,NZ2
+16,Azlycopodioides_NYBG2433,Azlycopodioides,Azorella lycopodioides,16,2,4.4,SA
+17,Aznitens_Boy,Aznitens,Azorella nitens,48,6,8.42,NZ1
+18,Aznitens_Wai3,Aznitens,Azorella nitens,48,6,8.42,NZ1
+19,Azpallida_Bro5,Azpallida,Azorella pallida,48,6,4.54,NZ2
+20,Azpolaris_Camp2,Azpolaris,Azorella polaris,48,6,8.09,Sub
+21,Azranunculus_NYBG2447,Azranunculus,Azorella ranunculus,16,2,NA,SA
+22,Azroughii_Sta5,Azroughii,Azorella roughii,32,4,8.09,NZ1

@@ -1,0 +1,13 @@
+,Table_Name,NO,SpeciesName,ChromosomeNumber,PloidyLevel,GenomeSize,Group,Density,Guardcelllength
+1,Azallanii,1,Azorella allanii,32,4,6.68,NZ1,66.90111111,19.71176692
+2,Azcockaynei,3,Azorella cockaynei,48,6,8.59,NZ1,89.66666667,17.58134656
+3,Azcolensoi,4,Azorella colensoi,32,10,14.6,NZ1,52.78444444,19.74392503
+4,Azcynopetala,7,Azorella haastii subsp. cyanopetala,32,4,4.53,NZ2,64.04166667,15.3565908
+5,Azexigua,5,Azorella exigua,32,4,6.76,NZ2,302.5,15.07371262
+6,Azfragosea,6,Azorella fragosea,NA,NA,NA,Au,134.625,14.66208193
+7,Azhaastii,8,Azorella haastii subsp. haastii,32,4,5.55,NZ2,59.82839506,18.12222204
+8,Azhookeri,9,Azorella hookeri,48,6,8.77,NZ1,65.58333333,18.3254541
+9,Azhydrocotyloides,10,Azorella hydrocotyloides,32,4,4.32,NZ2,80.8968254,22.3184914
+10,Aznitens,13,Azorella nitens,48,6,8.42,NZ1,90.88392857,17.8175574
+11,Azpallida,14,Azorella pallida,48,6,4.54,NZ2,58.37777778,17.50473807
+12,Azroughii,17,Azorella roughii,32,4,8.09,NZ1,58.27777778,23.27919039
