@@ -189,14 +189,16 @@ Azsize.infor$Table_Name <- reorder (Azsize.infor$Table_Name, Azsize.infor$A.size
 cols <- c("?x" = "grey", "2x" = "#CC79A7", "4x" = "skyblue", "6x" = "seagreen3", "10x" = "yellow3")
 
 p1 <- ggplot(Azsize.infor, aes(x=Azsize.infor$Table_Name, y=Azsize.infor$A.size3.A.size.Length, color=`Ploidy levels`)) + 
-  geom_violin() + 
-  geom_jitter(shape=16, position=position_jitter(0.2)) +
+  geom_violin(width = 0.50, scale = "width", fill = NA) +
+  geom_point(size = 0.8, alpha = 0.35,
+             position = position_jitter(width = 0.14, height = 0, seed = 42)) +
   scale_color_manual(values=cols) +
-  ylab("Guard cell length (??m)") +
+  scale_x_discrete(labels = function(x) sub("^Az\\s*", "A. ", x)) +
+  ylab(expression("Guard cell length (" * mu * "m)")) +
   
   theme(axis.title.x=element_blank(),
         #axis.ticks.x=element_blank(),
-        axis.text.x = element_text(angle = -10, vjust = 0.5, hjust=0),
+        axis.text.x = element_text(size = 13, colour = "black", angle = 0, hjust = 0.6),
         
         
         axis.line.x = element_line(colour = "grey50"),
@@ -228,14 +230,16 @@ Azsize.infor2$Table_Name <- reorder (Azsize.infor2$Table_Name, Azsize.infor2$x)
 cols <- c("?x" = "grey", "2x" = "#CC79A7", "4x" = "skyblue", "6x" = "seagreen3", "10x" = "yellow3")
 
 p2 <- ggplot(Azsize.infor2, aes(x=Azsize.infor2$Table_Name, y=Azsize.infor2$x, color=`Ploidy levels`)) + 
-  geom_boxplot() + 
-  geom_jitter(shape=16, position=position_jitter(0.2)) +
+  geom_violin(width = 0.50, scale = "width", fill = NA) +
+  geom_point(size = 0.8, alpha = 0.35,
+             position = position_jitter(width = 0.14, height = 0, seed = 42)) +
   scale_color_manual(values=cols) +
+  scale_x_discrete(labels = function(x) sub("^Az\\s*", "A. ", x)) +
   
-  ylab("Guard cell length (??m)") +
+  ylab(expression("Guard cell length (" * mu * "m)")) +
   
   theme(axis.title.x=element_blank(),
-        axis.text.x = element_text(angle = -10, vjust = 0.5, hjust=0),
+        axis.text.x = element_text(size = 13, colour = "black", angle = 0, hjust = 0.6),
         #axis.ticks.x=element_blank(),
         
         axis.line.x = element_line(colour = "grey50"),
@@ -259,17 +263,9 @@ p2 <- ggplot(Azsize.infor2, aes(x=Azsize.infor2$Table_Name, y=Azsize.infor2$x, c
 p2
 library(cowplot)
 
-pdf("../../../../Weixuan_Thesis_Chapter4/02_HybPiperOutput/FigS4_Azorella_stomata.pdf", width = 15, height = 10)
-
-plot_grid(p1, p2, ncol = 1)
-
-dev.off()
-
-
-
-png("../../../../Weixuan_Thesis_Chapter4/02_HybPiperOutput/FigS4_Azorella_stomata.png", width = 9000, height = 6000, res =500)
-plot_grid(p1, p2, ncol = 1)
-dev.off()
+stomata_figure <- plot_grid(p1, p2, ncol = 1)
+ggsave("FigS4_Azorella_stomata.pdf", stomata_figure, width = 17, height = 10)
+ggsave("FigS4_Azorella_stomata.png", stomata_figure, width = 17, height = 10, dpi = 300)
 
 ##############################################################################
 
